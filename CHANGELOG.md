@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-11
+
 ### Added
 
 - First version of the BVG / VBB Berlin integration: a departure-board device per stop (minutes, delay, line, direction), read from the public VBB transport.rest API.
@@ -21,4 +23,5 @@ the notes of the version's GitHub Release.
 
 - The template's demo devices, weather example, scene entries and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-bvg-vbb-berlin/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-bvg-vbb-berlin/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-bvg-vbb-berlin/releases/tag/v1.1.0
