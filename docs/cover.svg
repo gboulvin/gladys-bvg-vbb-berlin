@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#f0d722"/>
+  <rect y="400" width="800" height="134" fill="#1d1d1b"/>
+  <rect y="388" width="800" height="12" fill="#c4a900"/>
+  <g transform="translate(400 215)">
+    <rect x="-170" y="-110" width="340" height="190" rx="28" fill="#1d1d1b"/>
+    <rect x="-145" y="-85" width="130" height="80" rx="8" fill="#f0d722"/>
+    <rect x="15" y="-85" width="130" height="80" rx="8" fill="#f0d722"/>
+    <rect x="-145" y="10" width="290" height="14" rx="7" fill="#f0d722"/>
+    <circle cx="-110" cy="55" r="12" fill="#f0d722"/>
+    <circle cx="110" cy="55" r="12" fill="#f0d722"/>
+    <rect x="-60" y="-135" width="120" height="14" rx="7" fill="#1d1d1b"/>
+  </g>
+  <text x="400" y="458" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="64" fill="#f0d722">BVG / VBB Berlin</text>
+  <text x="400" y="502" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff">Next departures</text>
+</svg>

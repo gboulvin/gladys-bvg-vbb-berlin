@@ -1,6 +1,6 @@
 # BVG / VBB Berlin
 
-Transports de Berlin
+Next BVG / VBB departures in Berlin (buses, trams, U-Bahn, S-Bahn): sensors, scene triggers and actions, dashboard widget. Data from the free public transport.rest API.
 
 _Intégration BVG / VBB Berlin pour Gladys Assistant._
 
