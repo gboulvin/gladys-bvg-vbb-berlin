@@ -1,20 +1,34 @@
 # BVG / VBB Berlin
 
-Transports de Berlin
+Next BVG / VBB departures in Berlin (buses, trams, U-Bahn, S-Bahn) in Gladys.
 
 ## Installation
 
 1. In Gladys, open **Integrations**, then the external integrations store.
 2. Search for **BVG / VBB Berlin** and click **Install**.
-3. Wait for the container to start: the integration shows up in the list.
+3. Wait for the container to start.
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+Open the **Configuration** tab:
+
+- **Stop id**: the VBB id of your stop (default `900100003`, Alexanderplatz). Use the **Search a stop** action to find it by name.
+- **Walking time**: departures sooner than this are ignored.
+- **Lines** and **Transport modes**: restrict the departures shown.
+- **Delay threshold**: delay from which the _Departure delayed_ trigger fires.
+- **Refresh interval**: 60 s minimum.
+
+The **Test the VBB API** action checks the connection. Data comes from the free public transport.rest API (cloud, no account or key); the service only covers Berlin-Brandenburg (VBB).
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+The integration creates one **BVG / VBB** device per stop with four sensors: minutes before the next departure, its delay, its line and its direction.
+
+## Scenes and dashboards
+
+- **Triggers**: _Departure delayed_ and _Departure cancelled_, filterable by stop and line; variables: line, direction, delay, minutes.
+- **Action**: _Read the next departure_ (optionally for one line) returns found, minutes, line, direction and delay for the next actions of the scene.
+- **Widget**: _Next departures_ lists the next departures with their delays and a refresh button.
 
 ## Help
 
